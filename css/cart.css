@@ -1,0 +1,297 @@
+.title{
+    background-color: rgb(239 242 250);
+    margin-bottom: 0px;
+    color: #ee4d2d;
+    border-bottom: 1px solid rgb(223, 227, 237);
+
+}
+.thead{
+    height: 50px;
+    background-color: rgb(239 242 250);
+    border-bottom: 2px solid rgb(223, 227, 237);
+}
+
+.cartlist{
+    background-color: rgb(239 242 250);
+    display: flex;
+    /* height: 110px; */
+    padding: 20px;
+    box-sizing: content-box;
+    /* justify-content: space-around; */
+    border-top: 1px solid rgb(187, 190, 200);
+
+}
+
+.cartlist:first-child{
+    border: none;
+}
+
+.cart_item{
+    display: flex;
+}
+
+.checkbox{
+    padding: 10px;
+}
+
+.cart_infor{
+    display: flex;
+
+}
+
+.cart_img{
+    /*  */
+}
+
+.cart_img img{
+    /* max-width: 100%; */
+    max-height: 100px;
+}
+
+.cart_title{
+    flex: 1;
+}
+
+.cart_title>a{
+    color: #000;
+    text-decoration: none;
+}
+.cart_title div a{
+    text-decoration: none;
+}
+
+.promotion span{
+    border: 1px solid #ee4d2d;
+    color: #ee4d2d;
+    display: inline;
+    padding: 2px 4px;
+}
+
+.cart_input{
+    width: 40px;
+    text-align: center;
+}
+
+.cart_act a{
+    color: #000;
+    text-decoration: none;
+}
+.cart_act a:hover, .act-del:hover{
+    color: #ee4d2d;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* tbottom */
+.tbottom{
+    height: 150px;
+    background-color: rgb(239 242 250);
+    box-sizing: content-box;
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    box-shadow: 0px 0px 10px 5px rgb(205, 210, 223);
+    padding: 5px;
+}
+
+.tbottom-content{
+    border-top: 1px solid rgb(187, 190, 200);
+
+}
+
+.btn-buy{
+    background-color: #ee4d2d;
+    width: 100%;
+    color: #fff;
+}
+.btn-buy:hover{
+    background-color: #ee4d2d;
+    color: #fff;
+    opacity: 0.8;
+}
+
+.checkbox-wrapper-19 {
+    box-sizing: border-box;
+    --background-color: #fff;
+    --checkbox-height: 25px;
+}
+
+@-moz-keyframes dothabottomcheck-19 {
+    0% {
+    height: 0;
+    }
+    100% {
+    height: calc(var(--checkbox-height) / 2);
+    }
+}
+
+@-webkit-keyframes dothabottomcheck-19 {
+    0% {
+    height: 0;
+    }
+    100% {
+    height: calc(var(--checkbox-height) / 2);
+    }
+}
+
+@keyframes dothabottomcheck-19 {
+    0% {
+    height: 0;
+    }
+    100% {
+    height: calc(var(--checkbox-height) / 2);
+    }
+}
+
+@keyframes dothatopcheck-19 {
+    0% {
+    height: 0;
+    }
+    50% {
+    height: 0;
+    }
+    100% {
+    height: calc(var(--checkbox-height) * 1.2);
+    }
+}
+
+@-webkit-keyframes dothatopcheck-19 {
+    0% {
+    height: 0;
+    }
+    50% {
+    height: 0;
+    }
+    100% {
+    height: calc(var(--checkbox-height) * 1.2);
+    }
+}
+
+@-moz-keyframes dothatopcheck-19 {
+    0% {
+    height: 0;
+    }
+    50% {
+    height: 0;
+    }
+    100% {
+    height: calc(var(--checkbox-height) * 1.2);
+    }
+}
+
+.checkbox-wrapper-19 input[type=checkbox] {
+    display: none;
+}
+
+.checkbox-wrapper-19 .check-box {
+    height: var(--checkbox-height);
+    width: var(--checkbox-height);
+    background-color: transparent;
+    border: calc(var(--checkbox-height) * .1) solid #000;
+    border-radius: 5px;
+    position: relative;
+    display: inline-block;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    -moz-transition: border-color ease 0.2s;
+    -o-transition: border-color ease 0.2s;
+    -webkit-transition: border-color ease 0.2s;
+    transition: border-color ease 0.2s;
+    cursor: pointer;
+}
+.checkbox-wrapper-19 .check-box::before,
+.checkbox-wrapper-19 .check-box::after {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    position: absolute;
+    height: 0;
+    width: calc(var(--checkbox-height) * .2);
+    background-color: #34b93d;
+    display: inline-block;
+    -moz-transform-origin: left top;
+    -ms-transform-origin: left top;
+    -o-transform-origin: left top;
+    -webkit-transform-origin: left top;
+    transform-origin: left top;
+    border-radius: 5px;
+    content: " ";
+    -webkit-transition: opacity ease 0.5;
+    -moz-transition: opacity ease 0.5;
+    transition: opacity ease 0.5;
+}
+.checkbox-wrapper-19 .check-box::before {
+    top: calc(var(--checkbox-height) * .72);
+    left: calc(var(--checkbox-height) * .41);
+    box-shadow: 0 0 0 calc(var(--checkbox-height) * .05) var(--background-color);
+    -moz-transform: rotate(-135deg);
+    -ms-transform: rotate(-135deg);
+    -o-transform: rotate(-135deg);
+    -webkit-transform: rotate(-135deg);
+    transform: rotate(-135deg);
+}
+.checkbox-wrapper-19 .check-box::after {
+    top: calc(var(--checkbox-height) * .37);
+    left: calc(var(--checkbox-height) * .05);
+    -moz-transform: rotate(-45deg);
+    -ms-transform: rotate(-45deg);
+    -o-transform: rotate(-45deg);
+    -webkit-transform: rotate(-45deg);
+    transform: rotate(-45deg);
+}
+
+.checkbox-wrapper-19 input[type=checkbox]:checked + .check-box,
+.checkbox-wrapper-19 .check-box.checked {
+    border-color: #34b93d;
+}
+.checkbox-wrapper-19 input[type=checkbox]:checked + .check-box::after,
+.checkbox-wrapper-19 .check-box.checked::after {
+    height: calc(var(--checkbox-height) / 2);
+    -moz-animation: dothabottomcheck-19 0.2s ease 0s forwards;
+    -o-animation: dothabottomcheck-19 0.2s ease 0s forwards;
+    -webkit-animation: dothabottomcheck-19 0.2s ease 0s forwards;
+    animation: dothabottomcheck-19 0.2s ease 0s forwards;
+}
+.checkbox-wrapper-19 input[type=checkbox]:checked + .check-box::before,
+.checkbox-wrapper-19 .check-box.checked::before {
+    height: calc(var(--checkbox-height) * 1.2);
+    -moz-animation: dothatopcheck-19 0.4s ease 0s forwards;
+    -o-animation: dothatopcheck-19 0.4s ease 0s forwards;
+    -webkit-animation: dothatopcheck-19 0.4s ease 0s forwards;
+    animation: dothatopcheck-19 0.4s ease 0s forwards;
+}
+
+/* sm` applies to x-small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) { 
+    /* gio hang */
+    .cart-infor span{
+      display: none;
+    }
+}
+
+@media screen and (max-width: 991.98px){
+    /* giỏi hàng */
+.thead,.cart_total_price,.cart_quantity,.tbottom-content-span-rp{
+    display: none;
+  }
+  
+  .cartlist{
+    padding: 20px 5px!important;
+  }
+  .cart_input{
+    width: 30px !important;
+  }
+  /* san pham */
+  .pro-img img{
+    width: 60% !important;
+  }
+  
+}
+
+@media (min-width:992px){
+    /* gio hang */
+.cart_quantity-rp{
+    display: none;
+  }
+}

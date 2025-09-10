@@ -1,0 +1,58 @@
+
+
+.page{
+    text-align: center;
+    margin: 40px 0;
+  }
+  
+  .page a{
+    text-decoration: none;
+    background-color: #088178;
+    padding: 15px 20px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 600;
+  }
+  
+  .page a i{
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600; 
+  }
+
+  .g-hero{
+  
+    /* background-image: url("../img/comic.png"); */
+    background-color: #eff2fa;
+    height: 20vh;
+    width: 100%;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    /* padding: 14px; */
+  
+  }
+  
+  .g-hero h2{
+    color: red;
+    /* font-size: 8rem; */
+  }
+  
+  .g-hero p{
+    padding: 3rem 0 0 0;
+    font-size: 3rem;
+    color: blue;
+  }
+
+  .book_content{
+    background-color: #eff2fa;
+    margin-top: 20px;
+    padding: 0 5px;
+  }
+
+   .book_shop-content{
+     margin-bottom: 30px;
+     border-bottom: 2px solid rgb(235, 230, 230);
+   }
